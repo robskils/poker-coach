@@ -2,6 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<script>window.HT_TRACK=(function(){try{var k='ht_notrack',p=location.pathname;
+if(p==='/notrack/'||p==='/notrack'){if(/[?&]undo=1/.test(location.search))localStorage.removeItem(k);else localStorage.setItem(k,'1');return false;}
+return localStorage.getItem(k)!=='1';}catch(e){return true;}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hold'Em Tips</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -1173,7 +1176,6 @@ hr.gold { border-color: var(--border-gold); }
   .poker-table { width: 280px; height: 176px; }
 }
 </style>
-  <script async defer src='https://app.visitortracking.com/assets/js/tracer.js'></script>
   <script>
   function init_tracer() {
     var tracer = new Tracer({
@@ -1182,6 +1184,8 @@ hr.gold { border-color: var(--border-gold); }
       debug : false
     });
   }
+  if (window.HT_TRACK) { var vt = document.createElement('script'); vt.async = true; vt.defer = true;
+    vt.src = 'https://app.visitortracking.com/assets/js/tracer.js'; document.head.appendChild(vt); }
   </script>
 </head>
 <body>
